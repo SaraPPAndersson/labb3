@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.app-container {
+    background-color: pink;
+    padding: 30px;
+    border-radius: 16px;
+    width: 400px;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.todo-input {
+    padding: 10px;
+    width: 50%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+.add-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background-color: chartreuse;
+}
+
+.list-container {
+    margin: 20px;
+}
+.added-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-items {
+    background-color: #fafafa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+
+}
+
+.buttons {
+    display: flex;
+    gap: 3px;
+    /* margin-left: auto; */
+}
+
+button{
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
